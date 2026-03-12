@@ -1,0 +1,626 @@
+export const COURSES = [
+  {
+    id: "c1",
+    title: "React ile Web Geliştirme",
+    description:
+      "React temelleri, component mimarisi, Router ve state yönetimi.",
+    image:
+      "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Ayşe Demir",
+    instructorImage: "https://i.pravatar.cc/150?img=32",
+    category: "Yazılım",
+    level: "Başlangıç",
+    price: 0,
+    rating: 4.6,
+    reviewCount: 1240,
+    studentCount: 18200,
+    duration: "7s 20dk",
+    lessonCount: 18,
+    curriculum: [
+      {
+        section: "Giriş",
+        lessons: [
+          "Kurs Tanıtımı",
+          "Kurulum",
+          "Proje Yapısı",
+          "JSX Nedir?",
+          "İlk Component",
+        ],
+      },
+      {
+        section: "React Temelleri",
+        lessons: ["Props", "State", "useEffect", "Listeleme", "Formlar"],
+      },
+      {
+        section: "Router & Mini Proje",
+        lessons: ["React Router", "Dinamik Route", "404", "Deploy", "Özet"],
+      },
+    ],
+    reviews: [
+      {
+        user: "Can",
+        rating: 5,
+        comment: "Aşırı akıcı, çok şey öğrendim.",
+        date: "2025-12-10",
+      },
+      {
+        user: "Elif",
+        rating: 4,
+        comment: "Örnekler güzel, pratik çok.",
+        date: "2025-11-28",
+      },
+      {
+        user: "Murat",
+        rating: 5,
+        comment: "Router kısmı süper anlatılmış.",
+        date: "2025-12-01",
+      },
+    ],
+  },
+  {
+    id: "c2",
+    title: "JavaScript Modern Temeller",
+    description: "ES6+, async/await, DOM, modüller ve modern JS pratikleri.",
+    image:
+      "https://images.unsplash.com/photo-1522252234503-e356532cafd5?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Mehmet Kara",
+    instructorImage: "https://i.pravatar.cc/150?img=15",
+    category: "Yazılım",
+    level: "Başlangıç",
+    price: 399,
+    rating: 4.7,
+    reviewCount: 980,
+    studentCount: 14500,
+    duration: "9s 10dk",
+    lessonCount: 24,
+    curriculum: [
+      {
+        section: "JS Temeller",
+        lessons: ["Değişkenler", "Fonksiyonlar", "Diziler", "Objeler", "Scope"],
+      },
+      {
+        section: "Modern JS",
+        lessons: ["ES6", "Destructuring", "Spread", "Modules", "Promises"],
+      },
+      {
+        section: "DOM & Proje",
+        lessons: ["DOM Seçiciler", "Event", "Form", "Fetch", "Mini Proje"],
+      },
+    ],
+    reviews: [
+      {
+        user: "Büşra",
+        rating: 5,
+        comment: "Anlatım çok net.",
+        date: "2025-10-14",
+      },
+      {
+        user: "Ahmet",
+        rating: 4,
+        comment: "Projelerle pekişiyor.",
+        date: "2025-11-03",
+      },
+      {
+        user: "Zeynep",
+        rating: 5,
+        comment: "Async kısmı efsane.",
+        date: "2025-12-18",
+      },
+    ],
+  },
+  {
+    id: "c3",
+    title: "UI/UX Tasarım Prensipleri",
+    description: "Kullanıcı deneyimi, wireframe, tipografi ve renk teorisi.",
+    image:
+      "https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Deniz Arslan",
+    instructorImage: "https://i.pravatar.cc/150?img=44",
+    category: "Tasarım",
+    level: "Başlangıç",
+    price: 299,
+    rating: 4.4,
+    reviewCount: 410,
+    studentCount: 6200,
+    duration: "5s 40dk",
+    lessonCount: 16,
+    curriculum: [
+      {
+        section: "Temeller",
+        lessons: [
+          "UX Nedir?",
+          "UI Nedir?",
+          "Kullanıcı Araştırması",
+          "Persona",
+          "User Flow",
+        ],
+      },
+      {
+        section: "Tasarım",
+        lessons: ["Tipografi", "Renk", "Grid", "Bileşenler", "Design System"],
+      },
+      {
+        section: "Uygulama",
+        lessons: ["Wireframe", "Prototip", "Test", "Iterasyon", "Özet"],
+      },
+    ],
+    reviews: [
+      {
+        user: "Seda",
+        rating: 4,
+        comment: "Tasarım mantığı oturdu.",
+        date: "2025-09-22",
+      },
+      {
+        user: "Eren",
+        rating: 5,
+        comment: "Örnekler çok iyi.",
+        date: "2025-12-03",
+      },
+      {
+        user: "İrem",
+        rating: 4,
+        comment: "Daha fazla pratik isterdim.",
+        date: "2025-11-19",
+      },
+    ],
+  },
+  {
+    id: "c4",
+    title: "Proje Yönetimi 101",
+    description: "Agile, Scrum, Kanban, planlama ve takım iletişimi.",
+    image:
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Selim Yılmaz",
+    instructorImage: "https://i.pravatar.cc/150?img=7",
+    category: "İş",
+    level: "Başlangıç",
+    price: 249,
+    rating: 4.5,
+    reviewCount: 520,
+    studentCount: 7300,
+    duration: "4s 55dk",
+    lessonCount: 14,
+    curriculum: [
+      {
+        section: "Giriş",
+        lessons: ["PM Nedir?", "Kapsam", "Zaman", "Maliyet", "Risk"],
+      },
+      {
+        section: "Agile",
+        lessons: [
+          "Agile Mantığı",
+          "Scrum",
+          "Sprint",
+          "Backlog",
+          "Retrospective",
+        ],
+      },
+      {
+        section: "Araçlar",
+        lessons: ["Trello", "Jira", "Dokümantasyon", "Raporlama", "Özet"],
+      },
+    ],
+    reviews: [
+      {
+        user: "Hakan",
+        rating: 5,
+        comment: "Scrum netleşti.",
+        date: "2025-12-11",
+      },
+      {
+        user: "Pınar",
+        rating: 4,
+        comment: "Araç önerileri güzel.",
+        date: "2025-10-02",
+      },
+      { user: "Onur", rating: 5, comment: "Kısa ve öz.", date: "2025-11-27" },
+    ],
+  },
+  {
+    id: "c5",
+    title: "Odak ve Disiplin",
+    description: "Hedef koyma, alışkanlık inşası ve zaman yönetimi.",
+    image:
+      "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Ece Koç",
+    instructorImage: "https://i.pravatar.cc/150?img=25",
+    category: "Kişisel Gelişim",
+    level: "Başlangıç",
+    price: 199,
+    rating: 4.2,
+    reviewCount: 290,
+    studentCount: 5100,
+    duration: "3s 30dk",
+    lessonCount: 12,
+    curriculum: [
+      {
+        section: "Hedef",
+        lessons: ["Hedef Türleri", "Plan", "Takip", "Motivasyon", "Ölçüm"],
+      },
+      {
+        section: "Alışkanlık",
+        lessons: [
+          "Küçük Adımlar",
+          "Tetikleyiciler",
+          "Ödül",
+          "Zincir",
+          "Geri Dönüş",
+        ],
+      },
+      {
+        section: "Zaman",
+        lessons: ["Pomodoro", "Öncelik", "Enerji", "Dikkat", "Özet"],
+      },
+    ],
+    reviews: [
+      {
+        user: "Bora",
+        rating: 4,
+        comment: "Faydalı ipuçları.",
+        date: "2025-12-09",
+      },
+      {
+        user: "Melis",
+        rating: 4,
+        comment: "Pomodoro iyi anlatılmış.",
+        date: "2025-11-04",
+      },
+      {
+        user: "Cem",
+        rating: 5,
+        comment: "Disiplin kısmı çok iyi.",
+        date: "2025-12-20",
+      },
+    ],
+  },
+  {
+    id: "c6",
+    title: "Python ile Veri Analizi",
+    description: "Pandas, NumPy, veri temizleme ve görselleştirme.",
+    image:
+      "https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Nazlı Şen",
+    instructorImage: "https://i.pravatar.cc/150?img=13",
+    category: "Yazılım",
+    level: "Orta",
+    price: 499,
+    rating: 4.8,
+    reviewCount: 860,
+    studentCount: 11900,
+    duration: "8s 05dk",
+    lessonCount: 22,
+    curriculum: [
+      {
+        section: "Kurulum",
+        lessons: ["Ortam", "Notebook", "Dataset", "İlk Analiz", "Özet"],
+      },
+      {
+        section: "Pandas",
+        lessons: ["DataFrame", "Filtreleme", "Groupby", "Merge", "Eksikler"],
+      },
+      {
+        section: "Görselleştirme",
+        lessons: ["Plot", "Histogram", "Boxplot", "Çizgi", "Mini Proje"],
+      },
+    ],
+    reviews: [
+      {
+        user: "Yusuf",
+        rating: 5,
+        comment: "Pandas oturdu.",
+        date: "2025-12-06",
+      },
+      {
+        user: "Gamze",
+        rating: 5,
+        comment: "Çok pratik var.",
+        date: "2025-11-15",
+      },
+      {
+        user: "Arda",
+        rating: 4,
+        comment: "Tempo hızlı ama iyi.",
+        date: "2025-12-21",
+      },
+    ],
+  },
+  {
+    id: "c7",
+    title: "Figma ile Tasarım Pratiği",
+    description: "Auto-layout, components, prototipleme ve handoff.",
+    image:
+      "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Berk İnan",
+    instructorImage: "https://i.pravatar.cc/150?img=57",
+    category: "Tasarım",
+    level: "Orta",
+    price: 349,
+    rating: 4.5,
+    reviewCount: 370,
+    studentCount: 5400,
+    duration: "6s 10dk",
+    lessonCount: 17,
+    curriculum: [
+      {
+        section: "Araçlar",
+        lessons: ["Frames", "Auto Layout", "Styles", "Components", "Variants"],
+      },
+      {
+        section: "Prototip",
+        lessons: ["Link", "Flow", "Animations", "Hand-off", "Özet"],
+      },
+      {
+        section: "Uygulama",
+        lessons: ["Landing", "Dashboard", "Mobile", "Test", "Final"],
+      },
+    ],
+    reviews: [
+      {
+        user: "İlayda",
+        rating: 5,
+        comment: "Auto layout şahane.",
+        date: "2025-10-25",
+      },
+      {
+        user: "Oğuz",
+        rating: 4,
+        comment: "Proje kısmı iyi.",
+        date: "2025-12-02",
+      },
+      {
+        user: "Gül",
+        rating: 5,
+        comment: "Figma hızlandı bende.",
+        date: "2025-12-17",
+      },
+    ],
+  },
+  {
+    id: "c8",
+    title: "Dijital Pazarlama Temelleri",
+    description: "SEO, sosyal medya, içerik ve ölçümleme.",
+    image:
+      "https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Sibel Aydın",
+    instructorImage: "https://i.pravatar.cc/150?img=21",
+    category: "İş",
+    level: "Başlangıç",
+    price: 279,
+    rating: 4.3,
+    reviewCount: 310,
+    studentCount: 6200,
+    duration: "4s 20dk",
+    lessonCount: 13,
+    curriculum: [
+      {
+        section: "SEO",
+        lessons: ["Anahtar Kelime", "On-page", "Teknik", "Backlink", "Özet"],
+      },
+      {
+        section: "Sosyal Medya",
+        lessons: ["Platformlar", "İçerik", "Takvim", "Reklam", "Analiz"],
+      },
+      { section: "Ölçüm", lessons: ["KPI", "UTM", "GA", "Rapor", "Final"] },
+    ],
+    reviews: [
+      {
+        user: "Serkan",
+        rating: 4,
+        comment: "SEO kısmı iyi.",
+        date: "2025-12-08",
+      },
+      {
+        user: "Duygu",
+        rating: 4,
+        comment: "Örnekler yeterli.",
+        date: "2025-10-30",
+      },
+      {
+        user: "Efe",
+        rating: 5,
+        comment: "KPI kafama oturdu.",
+        date: "2025-11-26",
+      },
+    ],
+  },
+  {
+    id: "c9",
+    title: "İletişim Becerileri",
+    description: "Etkili iletişim, geri bildirim ve sunum teknikleri.",
+    image:
+      "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Hande Toprak",
+    instructorImage: "https://i.pravatar.cc/150?img=9",
+    category: "Kişisel Gelişim",
+    level: "Başlangıç",
+    price: 149,
+    rating: 4.1,
+    reviewCount: 180,
+    studentCount: 3900,
+    duration: "2s 50dk",
+    lessonCount: 10,
+    curriculum: [
+      {
+        section: "Temel",
+        lessons: ["Dinleme", "Empati", "Dil", "Beden", "Özet"],
+      },
+      {
+        section: "Geri Bildirim",
+        lessons: ["SBI", "Zor Konuşma", "Çatışma", "Çözüm", "Özet"],
+      },
+      {
+        section: "Sunum",
+        lessons: ["Hazırlık", "Akış", "Story", "Soru", "Final"],
+      },
+    ],
+    reviews: [
+      {
+        user: "Mina",
+        rating: 4,
+        comment: "Sunum kısmı iyi.",
+        date: "2025-12-19",
+      },
+      {
+        user: "Kaan",
+        rating: 4,
+        comment: "Empati bölümü güzel.",
+        date: "2025-11-07",
+      },
+      {
+        user: "Eda",
+        rating: 5,
+        comment: "Pratik öneriler var.",
+        date: "2025-12-05",
+      },
+    ],
+  },
+  {
+    id: "c10",
+    title: "Node.js ile API Mantığı",
+    description: "REST mantığı ve örnek endpoint tasarımı.",
+    image:
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Alper Öztürk",
+    instructorImage: "https://i.pravatar.cc/150?img=38",
+    category: "Yazılım",
+    level: "İleri",
+    price: 599,
+    rating: 4.6,
+    reviewCount: 540,
+    studentCount: 8400,
+    duration: "7s 45dk",
+    lessonCount: 19,
+    curriculum: [
+      {
+        section: "Temel",
+        lessons: ["HTTP", "REST", "Express", "Middlewares", "Özet"],
+      },
+      {
+        section: "API",
+        lessons: ["CRUD", "Validation", "Auth", "Errors", "Logging"],
+      },
+      {
+        section: "Proje",
+        lessons: ["Struktur", "Test", "Docs", "Deploy", "Final"],
+      },
+    ],
+    reviews: [
+      { user: "Tolga", rating: 5, comment: "REST oturdu.", date: "2025-12-13" },
+      {
+        user: "Aslı",
+        rating: 4,
+        comment: "Auth kısa kalmış.",
+        date: "2025-11-12",
+      },
+      {
+        user: "Batu",
+        rating: 5,
+        comment: "Deploy çok işime yaradı.",
+        date: "2025-12-22",
+      },
+    ],
+  },
+  {
+    id: "c11",
+    title: "Grafik Tasarım Temelleri",
+    description: "Kompozisyon, renk, tipografi ve afiş tasarımı.",
+    image:
+      "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Meltem Korkmaz",
+    instructorImage: "https://i.pravatar.cc/150?img=41",
+    category: "Tasarım",
+    level: "Başlangıç",
+    price: 229,
+    rating: 4.0,
+    reviewCount: 205,
+    studentCount: 4600,
+    duration: "3s 40dk",
+    lessonCount: 11,
+    curriculum: [
+      {
+        section: "Temel",
+        lessons: ["Renk", "Tipografi", "Grid", "Hiyerarşi", "Özet"],
+      },
+      {
+        section: "Uygulama",
+        lessons: ["Afiş", "Sosyal Medya", "Logo", "Mockup", "Özet"],
+      },
+      {
+        section: "Final",
+        lessons: ["Portfolyo", "Sunum", "Revize", "Export", "Kapanış"],
+      },
+    ],
+    reviews: [
+      {
+        user: "Suat",
+        rating: 4,
+        comment: "Hiyerarşi güzel.",
+        date: "2025-12-04",
+      },
+      {
+        user: "Gizem",
+        rating: 4,
+        comment: "Mockup kısmı iyi.",
+        date: "2025-10-18",
+      },
+      {
+        user: "Nisa",
+        rating: 5,
+        comment: "Portfolyo önerileri harika.",
+        date: "2025-12-23",
+      },
+    ],
+  },
+  {
+    id: "c12",
+    title: "İş Hayatında Excel",
+    description: "Formüller, pivot, grafikler ve raporlama pratikleri.",
+    image:
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=60",
+    instructor: "Koray Ekin",
+    instructorImage: "https://i.pravatar.cc/150?img=28",
+    category: "İş",
+    level: "Orta",
+    price: 199,
+    rating: 4.3,
+    reviewCount: 330,
+    studentCount: 7100,
+    duration: "4s 05dk",
+    lessonCount: 15,
+    curriculum: [
+      {
+        section: "Temel",
+        lessons: ["Arayüz", "Formüller", "IF", "LOOKUP", "Özet"],
+      },
+      {
+        section: "Pivot",
+        lessons: ["Pivot Nedir", "Alanlar", "Filtre", "Grafik", "Özet"],
+      },
+      {
+        section: "Rapor",
+        lessons: ["Dashboard", "KPI", "Şablon", "Sunum", "Final"],
+      },
+    ],
+    reviews: [
+      {
+        user: "Ekin",
+        rating: 4,
+        comment: "Pivot iyi anlatılmış.",
+        date: "2025-11-02",
+      },
+      {
+        user: "Fırat",
+        rating: 4,
+        comment: "Dashboard faydalı.",
+        date: "2025-12-14",
+      },
+      {
+        user: "Ayça",
+        rating: 5,
+        comment: "İş için çok iyi.",
+        date: "2025-12-24",
+      },
+    ],
+  },
+];
